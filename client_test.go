@@ -4,8 +4,8 @@ import (
 	"fmt"
 	"testing"
 
-	mocksconfig "github.com/goravel/framework/mocks/config"
-	"github.com/goravel/framework/support/env"
+	mocksconfig "github.com/gradii/framework/mocks/config"
+	"github.com/gradii/framework/support/env"
 	"github.com/spf13/cast"
 	"github.com/stretchr/testify/suite"
 )

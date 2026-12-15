@@ -1,13 +1,13 @@
 package facades
 
 import (
-	"github.com/goravel/framework/contracts/cache"
-	"github.com/goravel/framework/contracts/queue"
-	"github.com/goravel/framework/contracts/session"
+	"github.com/gradii/framework/contracts/cache"
+	"github.com/gradii/framework/contracts/queue"
+	"github.com/gradii/framework/contracts/session"
 
 	goredis "github.com/redis/go-redis/v9"
 
-	"github.com/goravel/redis"
+	"github.com/gradii/redis"
 )
 
 func Cache(store string) (cache.Driver, error) {

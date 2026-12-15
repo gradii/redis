@@ -7,8 +7,8 @@ import (
 	"sync"
 	"time"
 
-	"github.com/goravel/framework/contracts/config"
-	"github.com/goravel/framework/support/color"
+	"github.com/gradii/framework/contracts/config"
+	"github.com/gradii/framework/support/color"
 	"github.com/redis/go-redis/v9"
 )
 

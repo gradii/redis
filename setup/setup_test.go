@@ -9,13 +9,13 @@ import (
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/require"
 
-	"github.com/goravel/framework/packages"
-	"github.com/goravel/framework/support"
+	"github.com/gradii/framework/packages"
+	"github.com/gradii/framework/support"
 )
 
 const appStub = `package bootstrap
 
-import "github.com/goravel/framework/foundation"
+import "github.com/gradii/framework/foundation"
 
 func Boot() {
 	foundation.Setup().WithProviders(Providers).Create()
@@ -24,7 +24,7 @@ func Boot() {
 
 const providersStub = `package bootstrap
 
-import "github.com/goravel/framework/contracts/foundation"
+import "github.com/gradii/framework/contracts/foundation"
 
 func Providers() []foundation.ServiceProvider {
 	return []foundation.ServiceProvider{}
@@ -34,7 +34,7 @@ func Providers() []foundation.ServiceProvider {
 const cacheConfigStub = `package config
 
 import (
-	"github.com/goravel/framework/facades"
+	"github.com/gradii/framework/facades"
 )
 
 func init() {
@@ -56,7 +56,7 @@ func init() {
 const queueConfigStub = `package config
 
 import (
-	"github.com/goravel/framework/facades"
+	"github.com/gradii/framework/facades"
 )
 
 func init() {
@@ -78,7 +78,7 @@ func init() {
 const sessionConfigStub = `package config
 
 import (
-	"github.com/goravel/framework/facades"
+	"github.com/gradii/framework/facades"
 )
 
 func init() {
@@ -100,7 +100,7 @@ func init() {
 const databaseConfigStub = `package config
 
 import (
-	"github.com/goravel/framework/facades"
+	"github.com/gradii/framework/facades"
 )
 
 func init() {
@@ -419,7 +419,7 @@ func TestUninstallActions_CustomStoreKeepsImport(t *testing.T) {
 	content = readFile(t, cachePath)
 	assert.Contains(t, content, `"custom": map[string]any{`)
 	assert.Contains(t, content, "cache.Driver")
-	assert.Contains(t, content, `"github.com/goravel/framework/contracts/cache"`)
+	assert.Contains(t, content, `"github.com/gradii/framework/contracts/cache"`)
 	assert.NotContains(t, content, `"redis": map[string]any{`)
 }
 
@@ -572,7 +572,7 @@ func TestUninstallActions_MissingDefault(t *testing.T) {
 	writeFile(t, filepath.Join(root, "config", "cache.go"), `package config
 
 import (
-	"github.com/goravel/framework/facades"
+	"github.com/gradii/framework/facades"
 )
 
 func init() {

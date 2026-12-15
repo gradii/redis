@@ -10,7 +10,7 @@ import (
 	"strings"
 	"time"
 
-	contractscache "github.com/goravel/framework/contracts/cache"
+	contractscache "github.com/gradii/framework/contracts/cache"
 	"github.com/redis/go-redis/v9"
 )
 

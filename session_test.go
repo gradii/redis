@@ -6,8 +6,8 @@ import (
 	"testing"
 	"time"
 
-	mocksconfig "github.com/goravel/framework/mocks/config"
-	"github.com/goravel/framework/support/env"
+	mocksconfig "github.com/gradii/framework/mocks/config"
+	"github.com/gradii/framework/support/env"
 	"github.com/redis/go-redis/v9"
 	"github.com/stretchr/testify/suite"
 )

@@ -5,15 +5,15 @@ import (
 	"fmt"
 	"testing"
 
-	"github.com/goravel/framework/foundation/json"
-	mocksconfig "github.com/goravel/framework/mocks/config"
-	mocksfoundation "github.com/goravel/framework/mocks/foundation"
-	mocksqueue "github.com/goravel/framework/mocks/queue"
-	"github.com/goravel/framework/process"
+	"github.com/gradii/framework/foundation/json"
+	mocksconfig "github.com/gradii/framework/mocks/config"
+	mocksfoundation "github.com/gradii/framework/mocks/foundation"
+	mocksqueue "github.com/gradii/framework/mocks/queue"
+	"github.com/gradii/framework/process"
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/require"
 
-	"github.com/goravel/redis"
+	"github.com/gradii/redis"
 )
 
 func TestMakingSessionWithRealImplementation(t *testing.T) {

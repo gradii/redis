@@ -8,15 +8,15 @@ import (
 	"github.com/dave/dst/dstutil"
 	"github.com/subosito/gotenv"
 
-	contractspackages "github.com/goravel/framework/contracts/packages"
-	contractsmodify "github.com/goravel/framework/contracts/packages/modify"
-	"github.com/goravel/framework/packages"
-	"github.com/goravel/framework/packages/match"
-	"github.com/goravel/framework/packages/modify"
-	"github.com/goravel/framework/support/env"
-	"github.com/goravel/framework/support/file"
-	"github.com/goravel/framework/support/path"
-	supportstubs "github.com/goravel/framework/support/stubs"
+	contractspackages "github.com/gradii/framework/contracts/packages"
+	contractsmodify "github.com/gradii/framework/contracts/packages/modify"
+	"github.com/gradii/framework/packages"
+	"github.com/gradii/framework/packages/match"
+	"github.com/gradii/framework/packages/modify"
+	"github.com/gradii/framework/support/env"
+	"github.com/gradii/framework/support/file"
+	"github.com/gradii/framework/support/path"
+	supportstubs "github.com/gradii/framework/support/stubs"
 )
 
 func main() {
@@ -70,10 +70,10 @@ func installActions(setup contractspackages.Setup) []contractsmodify.Apply {
 	facadesPackage := setup.Paths().Facades().Package()
 	envPath := path.Base(".env")
 	envExamplePath := path.Base(".env.example")
-	cacheContract := "github.com/goravel/framework/contracts/cache"
-	queueContract := "github.com/goravel/framework/contracts/queue"
-	sessionContract := "github.com/goravel/framework/contracts/session"
-	redisFacades := "github.com/goravel/redis/facades"
+	cacheContract := "github.com/gradii/framework/contracts/cache"
+	queueContract := "github.com/gradii/framework/contracts/queue"
+	sessionContract := "github.com/gradii/framework/contracts/session"
+	redisFacades := "github.com/gradii/redis/facades"
 
 	return []contractsmodify.Apply{
 		// Add redis service provider to app.go if not using bootstrap setup
@@ -154,10 +154,10 @@ func uninstallActions(setup contractspackages.Setup) []contractsmodify.Apply {
 	facadesPackage := setup.Paths().Facades().Package()
 	envPath := path.Base(".env")
 	envExamplePath := path.Base(".env.example")
-	cacheContract := "github.com/goravel/framework/contracts/cache"
-	queueContract := "github.com/goravel/framework/contracts/queue"
-	sessionContract := "github.com/goravel/framework/contracts/session"
-	redisFacades := "github.com/goravel/redis/facades"
+	cacheContract := "github.com/gradii/framework/contracts/cache"
+	queueContract := "github.com/gradii/framework/contracts/queue"
+	sessionContract := "github.com/gradii/framework/contracts/session"
+	redisFacades := "github.com/gradii/redis/facades"
 
 	return []contractsmodify.Apply{
 		// Remove redis service provider from app.go if not using bootstrap setup

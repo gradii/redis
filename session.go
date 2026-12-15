@@ -6,8 +6,8 @@ import (
 	"fmt"
 	"time"
 
-	"github.com/goravel/framework/contracts/config"
-	"github.com/goravel/framework/contracts/session"
+	"github.com/gradii/framework/contracts/config"
+	"github.com/gradii/framework/contracts/session"
 	"github.com/redis/go-redis/v9"
 )
 
