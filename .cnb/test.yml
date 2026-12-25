@@ -27,11 +27,6 @@
 
 main:
   push:
-    - name: Test (go 1.26)
-      <<: *test
-      docker:
-        image: golang:1.26
-        volumes: *go-cache
     - name: Test (go 1.27)
       <<: *test
       docker:
@@ -40,11 +35,6 @@ main:
 
 "**":
   pull_request:
-    - name: Test (go 1.26)
-      <<: *test
-      docker:
-        image: golang:1.26
-        volumes: *go-cache-read-only
     - name: Test (go 1.27)
       <<: *test
       docker:
