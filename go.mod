@@ -6,7 +6,7 @@ toolchain go1.27.5
 
 require (
 	github.com/dave/dst v0.28.0
-	github.com/gradii/framework v1.21.0-beta.1
+	github.com/gradii/framework v1.21.0-beta.2
 	github.com/redis/go-redis/v9 v9.24.1
 	github.com/spf13/cast v1.10.0
 	github.com/stretchr/testify v1.12.1
